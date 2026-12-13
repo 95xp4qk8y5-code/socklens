@@ -1,5 +1,9 @@
 # socklens
 
+[![CI](https://github.com/95xp4qk8y5-code/socklens/actions/workflows/ci.yml/badge.svg)](https://github.com/95xp4qk8y5-code/socklens/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/95xp4qk8y5-code/socklens)](https://github.com/95xp4qk8y5-code/socklens/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **Panoramic local port, process, Git repository, Docker container, and SSH tunnel inspector — single Rust binary with instant CLI table + interactive TUI.**
 
 Stop squinting at raw `lsof` / `ss` / `netstat` walls of text to figure out what is occupying port `3000`, which Git branch spawned that forgotten dev server, or which ports are accidentally exposed on `0.0.0.0`.
@@ -47,6 +51,23 @@ tcp   3000    [LOCAL]    [GIT]      18421    142.3M   webapp (feat/auth)        
 tcp   3773    [LOCAL]    [APP]      4102     218.5M   node                         [UP] HTTP 200 (0.8ms) @ 127.0.0.1
 tcp   5432    [EXPOSED]  [DOCKER]   2910     64.2M    container:a1b2c3d4e5f6 (pg)  [UP] TCP OK (0.4ms) @ 0.0.0.0
 tcp   8080    [LOCAL]    [SSH-TUN]  9344     7.8M     ssh -L 127.0.0.1:8080:...    [UP] HTTP 200 (14.2ms) @ 127.0.0.1
+```
+
+## Installation
+
+Download prebuilt single binaries (Linux x86_64, macOS Apple Silicon, Windows x86_64 + `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/95xp4qk8y5-code/socklens/releases/latest):
+
+```bash
+# Linux (x86_64)
+curl -fsSL https://github.com/95xp4qk8y5-code/socklens/releases/latest/download/socklens-v0.1.1-x86_64-unknown-linux-gnu.tar.gz | tar -xz
+./socklens
+
+# macOS (Apple Silicon)
+curl -fsSL https://github.com/95xp4qk8y5-code/socklens/releases/latest/download/socklens-v0.1.1-aarch64-apple-darwin.tar.gz | tar -xz
+./socklens
+
+# Or install directly from GitHub with Cargo
+cargo install --git https://github.com/95xp4qk8y5-code/socklens
 ```
 
 ## Building from Source

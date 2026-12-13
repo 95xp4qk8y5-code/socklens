@@ -1,12 +1,16 @@
+use crate::attrib::classify_service;
+#[cfg(target_os = "linux")]
 use crate::attrib::{
-    classify_service, extract_docker_id_from_cgroup, extract_ssh_tunnels, find_git_info,
-    redact_cmdline,
+    extract_docker_id_from_cgroup, extract_ssh_tunnels, find_git_info, redact_cmdline,
 };
 use crate::model::{BindScope, Proto, SocketEntry};
 use anyhow::Result;
+#[cfg(target_os = "linux")]
 use std::collections::{BTreeMap, HashMap};
+#[cfg(target_os = "linux")]
 use std::fs;
 use std::net::{IpAddr, Ipv4Addr, Ipv6Addr};
+#[cfg(target_os = "linux")]
 use std::path::Path;
 
 #[derive(Debug, Clone)]
@@ -17,6 +21,7 @@ pub struct RawSocket {
     pub inode: u64,
 }
 
+#[cfg(target_os = "linux")]
 #[derive(Debug, Clone)]
 struct ProcInfo {
     pid: u32,

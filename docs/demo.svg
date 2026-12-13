@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="313" viewBox="0 0 920 313" role="img" aria-label="socklens — Panoramic Port, Git, Docker &amp; SSH Tunnel Inspector">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="313" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="1.2"/>
+  <path d="M1 14 Q1 1 14 1 L906 1 Q919 1 919 14 L919 42 L1 42 Z" fill="#1c2128"/>
+  <line x1="1" y1="42" x2="919" y2="42" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="21" r="6" fill="#27c93f"/>
+  <text x="460" y="26" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">socklens — Panoramic Port, Git, Docker &amp; SSH Tunnel Inspector</text>
+  <text x="24" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#58a6ff" font-weight="700">$</tspan><tspan fill="#e6edf3"> socklens --probe</tspan></text>
+  <text x="24" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3" font-weight="700">socklens v0.1.1  </tspan><tspan fill="#8b949e">Sockets: 5  Exposed(0.0.0.0/::): 2  Git Projects: 3</tspan></text>
+  <text x="24" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e" font-weight="700">PROTO PORT    SCOPE      KIND       PID      RSS      CONTEXT                   HEALTH / BIND</tspan></text>
+  <text x="24" y="173" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#8b949e">---------------------------------------------------------------------------------------------------</tspan></text>
+  <text x="24" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">tcp   3000    </tspan><tspan fill="#3fb950" font-weight="700">[LOCAL]  </tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff" font-weight="700">[GIT]    </tspan><tspan fill="#e6edf3">  18421    142.3M   webapp (feat/auth)        </tspan><tspan fill="#3fb950" font-weight="700">[UP]</tspan><tspan fill="#8b949e"> HTTP 200 (1.1ms) @ 127.0.0.1</tspan></text>
+  <text x="24" y="215" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">tcp   5432    </tspan><tspan fill="#d29922" font-weight="700">[EXPOSED]</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff" font-weight="700">[DOCKER] </tspan><tspan fill="#e6edf3">  2910     64.2M    container:a1b2c3d4e5f6    </tspan><tspan fill="#3fb950" font-weight="700">[UP]</tspan><tspan fill="#8b949e"> TCP OK (0.4ms) @ 0.0.0.0</tspan></text>
+  <text x="24" y="236" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">tcp   8080    </tspan><tspan fill="#3fb950" font-weight="700">[LOCAL]  </tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#bc8cff" font-weight="700">[SSH-TUN]</tspan><tspan fill="#e6edf3">  9344     7.8M     ssh -L 127.0.0.1:8080     </tspan><tspan fill="#3fb950" font-weight="700">[UP]</tspan><tspan fill="#8b949e"> HTTP 200 (14.2ms) @ 127.0.0.1</tspan></text>
+  <text x="24" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">tcp   8772    </tspan><tspan fill="#58a6ff" font-weight="700">[LAN]    </tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff" font-weight="700">[GIT]    </tspan><tspan fill="#e6edf3">  9478     60.9M    status (master)           </tspan><tspan fill="#3fb950" font-weight="700">[UP]</tspan><tspan fill="#8b949e"> HTTP 405 (0.4ms) @ 192.168.1.9</tspan></text>
+  <text x="24" y="278" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.2" xml:space="preserve"><tspan fill="#e6edf3">tcp   8789    </tspan><tspan fill="#d29922" font-weight="700">[EXPOSED]</tspan><tspan fill="#e6edf3">  </tspan><tspan fill="#58a6ff" font-weight="700">[GIT]    </tspan><tspan fill="#e6edf3">  2106     136.9M   freebie-radar (main)      </tspan><tspan fill="#3fb950" font-weight="700">[UP]</tspan><tspan fill="#8b949e"> HTTP 200 (19.5ms) @ 0.0.0.0</tspan></text>
+</svg>

@@ -6,6 +6,8 @@
 
 **Panoramic local port, process, Git repository, Docker container, and SSH tunnel inspector — single Rust binary with instant CLI table + interactive TUI.**
 
+![socklens terminal demo](./docs/demo.svg)
+
 Stop squinting at raw `lsof` / `ss` / `netstat` walls of text to figure out what is occupying port `3000`, which Git branch spawned that forgotten dev server, or which ports are accidentally exposed on `0.0.0.0`.
 
 ## Key Features
@@ -55,7 +57,15 @@ tcp   8080    [LOCAL]    [SSH-TUN]  9344     7.8M     ssh -L 127.0.0.1:8080:... 
 
 ## Installation
 
-Download prebuilt single binaries (Linux x86_64, macOS Apple Silicon, Windows x86_64 + `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/95xp4qk8y5-code/socklens/releases/latest):
+```bash
+# macOS (Apple Silicon) & Linux (x86_64) via Homebrew
+brew install 95xp4qk8y5-code/tap/socklens
+
+# Or install directly from GitHub with Cargo
+cargo install --git https://github.com/95xp4qk8y5-code/socklens
+```
+
+Or download prebuilt single binaries (Linux x86_64, macOS Apple Silicon, Windows x86_64 + `SHA256SUMS.txt`) from [GitHub Releases](https://github.com/95xp4qk8y5-code/socklens/releases/latest):
 
 ```bash
 # Linux (x86_64)
@@ -65,9 +75,6 @@ curl -fsSL https://github.com/95xp4qk8y5-code/socklens/releases/latest/download/
 # macOS (Apple Silicon)
 curl -fsSL https://github.com/95xp4qk8y5-code/socklens/releases/latest/download/socklens-v0.1.1-aarch64-apple-darwin.tar.gz | tar -xz
 ./socklens
-
-# Or install directly from GitHub with Cargo
-cargo install --git https://github.com/95xp4qk8y5-code/socklens
 ```
 
 ## Building from Source
